@@ -1,6 +1,6 @@
 # Objetivos técnicos
 Implementar un único sistema de "lanzar hechizo" que detecte qué objeto ha sido alcanzado y dispare la reacción exagerada predefinida de ese objeto (partículas, animación, sonido).
-
+# Tutorialización
 La primera escena (el bosque) introduce el único verbo del juego mediante diseño de nivel: el primer obstáculo solo tiene una solución posible y evidente, sin texto de tutorial. Los controles serán reconfigurables desde el menú de opciones desde el primer momento.
 
 
