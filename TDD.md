@@ -1,6 +1,10 @@
 # Objetivos técnicos
 Implementar un único sistema de "lanzar hechizo" que detecte qué objeto ha sido alcanzado y dispare la reacción exagerada predefinida de ese objeto (partículas, animación, sonido).
 
+La primera escena (el bosque) introduce el único verbo del juego mediante diseño de nivel: el primer obstáculo solo tiene una solución posible y evidente, sin texto de tutorial. Los controles serán reconfigurables desde el menú de opciones desde el primer momento.
+
+
+
 # Riesgos técnicos
 * El mayor riesgo no es técnico sino de diseño del humor: que los efectos exagerados no resulten graciosos o se sientan repetitivos. Mitigarlo con una sesión de playtesting centrada únicamente en si las reacciones provocan risa o sorpresa. 
 * Riesgo técnico menor: sincronizar animación + partículas + sonido para que el "golpe cómico" funcione; se resuelve con un sistema de eventos de animación simple en vez de lógica compleja.
