@@ -1,0 +1,2 @@
+# Objetivos
+El objetivo del jugador es llegar a la torre del maestro y entregar el frasco. No hay condición de derrota: el tono cómico se apoya en que el jugador nunca puede "perder", solo generar situaciones más o menos caóticas de camino a la meta.
