@@ -1,0 +1,2 @@
+# Tutorial
+La primera escena (el bosque) introduce el único verbo del juego mediante diseño de nivel: el primer obstáculo solo tiene una solución posible y evidente, sin texto de tutorial. Los controles serán reconfigurables desde el menú de opciones desde el primer momento.
