@@ -1,6 +1,6 @@
 # Overview
 El jugador es el aprendiz más torpe de la academia de magos. Su examen final consiste en cruzar el bosque, llegar a la torre del maestro y entregarle un frasco sin romperlo. El problema es que su magia nunca hace exactamente lo que se supone que debe hacer: cada hechizo tiene el efecto correcto en teoría, pero se le va la mano de forma exagerada y cómica. Sesión de juego de 10-15 minutos.
 # Pilares del proyecto
-## Un solo verbo, muchas consecuencias. Toda la experiencia se apoya en un único botón de lanzar hechizo; la variedad no viene de añadir más verbos, sino de cómo reacciona cada objeto del escenario. Este pilar mantiene el scope mínimo y viable en solitario.
-## El chiste es el puzle. El efecto exagerado del hechizo no es solo un gag visual: es la herramienta que el jugador necesita para avanzar. Nunca hay humor "de relleno" separado de la mecánica.
-## Comedia sin palabras. El humor se apoya en física, partículas y animaciones cortas, no en diálogo extenso ni voces. Esto mantiene el coste de producción bajo y evita depender de un guion largo.
+ Un solo verbo, muchas consecuencias. Toda la experiencia se apoya en un único botón de lanzar hechizo; la variedad no viene de añadir más verbos, sino de cómo reacciona cada objeto del escenario. Este pilar mantiene el scope mínimo y viable en solitario.
+El chiste es el puzle. El efecto exagerado del hechizo no es solo un gag visual: es la herramienta que el jugador necesita para avanzar. Nunca hay humor "de relleno" separado de la mecánica.
+ Comedia sin palabras. El humor se apoya en física, partículas y animaciones cortas, no en diálogo extenso ni voces. Esto mantiene el coste de producción bajo y evita depender de un guion largo.
