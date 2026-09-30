@@ -33,3 +33,5 @@ El objetivo del jugador es llegar a la torre del maestro y entregar el frasco. N
 * Descripción general: el jugador entrega el frasco al maestro; tras todo el caos previo, un último gag decide si el frasco sobrevive o se rompe de la forma más tonta posible.
 * Objetivos: cerrar la experiencia con una única broma de remate, sin ramificaciones ni finales múltiples que aumenten el scope.
 * Reglas: no requiere input adicional del jugador más allá de llegar hasta el maestro; es una escena mayormente cinemática corta.
+# Controles
+Accion Teclado Mando Moverse WASD Stick izquierdo Apuntar Raton Stick derecho Lanzar hechizo Click izquierdo Gatillo derecho
