@@ -14,4 +14,4 @@ mecánica (los efectos exagerados de la magia) y no de texto o cinemáticas.
 ## Se va a hacer:
 un único verbo jugable (lanzar hechizo) con 3-4 efectos exagerados distintos según el objeto del escenario; tres escenas cortas (bosque, obstáculo cómico, entrega final); un final único con un cierre cómico.
 ## No se va a hacer: 
-sistema de combate, árbol de hechizos o habilidades, múltiples rutas o finales alternativos, diálogos ramificados. El scope se mantiene deliberadamente mínimo para poder pulir el timing cómico de los efectos, que es el corazón del proyecto.
+sistema de combate, árbol de hechizos o habilidades, múltiples rutas o finales alternativos, diálogos ramificados. El scope se mantiene  mínimo para poder pulir el timing cómico de los efectos, que es el corazón del proyecto.
